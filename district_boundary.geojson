@@ -1,0 +1,28 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kaski District",
+        "headquarters": "Pokhara",
+        "province": "Gandaki Province",
+        "description": "District in Gandaki Province, key hub for mountain trekking and tourism in central Nepal."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [83.75, 28.45],
+            [84.10, 28.50],
+            [84.20, 28.25],
+            [84.15, 28.05],
+            [83.80, 28.00],
+            [83.70, 28.15],
+            [83.75, 28.45]
+          ]
+        ]
+      }
+    }
+  ]
+}

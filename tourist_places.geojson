@@ -1,0 +1,226 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "tourist_1",
+        "name": "Phewa Lake",
+        "category": "Tourist Places",
+        "description": "A beautiful freshwater lake in Pokhara, famous for boating and stunning reflections of Mount Machhapuchhre.",
+        "district": "Kaski",
+        "province": "Gandaki",
+        "image_url": "https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=400&q=80",
+        "nearby_facilities": "Boating, Cafes, Lakeside hotels, Currency exchanges"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [83.9450, 28.2130]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "tourist_2",
+        "name": "Begnas Lake",
+        "category": "Tourist Places",
+        "description": "A serene and quiet freshwater lake, ideal for boating, fishing, and peaceful nature walks away from the crowds.",
+        "district": "Kaski",
+        "province": "Gandaki",
+        "image_url": "https://images.unsplash.com/photo-1578593139888-39622e2077ef?auto=format&fit=crop&w=400&q=80",
+        "nearby_facilities": "Boating, Local fish restaurants, Resorts, Hiking trails"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [84.0950, 28.1750]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "tourist_3",
+        "name": "Rupa Lake",
+        "category": "Tourist Places",
+        "description": "A tranquil lake separated from Begnas Lake by a forested ridge, famous for traditional cage aquaculture.",
+        "district": "Kaski",
+        "province": "Gandaki",
+        "image_url": "https://images.unsplash.com/photo-1605649487212-47bdab064df7?auto=format&fit=crop&w=400&q=80",
+        "nearby_facilities": "Fishery tours, Boating, Scenic viewpoints"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [84.1130, 28.1480]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "tourist_4",
+        "name": "Devi's Fall",
+        "category": "Tourist Places",
+        "description": "An extraordinary waterfall that cascades into a deep, narrow canal and tunnels into Gupteshwor Cave underground.",
+        "district": "Kaski",
+        "province": "Gandaki",
+        "image_url": "https://images.unsplash.com/photo-1596701062351-8c2c14d1fdd0?auto=format&fit=crop&w=400&q=80",
+        "nearby_facilities": "Souvenir markets, Parking, Restrooms, Garden"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [83.9572, 28.1895]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "tourist_5",
+        "name": "Gupteshwor Cave",
+        "category": "Tourist Places",
+        "description": "A sacred and geological cave opposite Devi's Fall, housing a natural stone shrine dedicated to Lord Shiva.",
+        "district": "Kaski",
+        "province": "Gandaki",
+        "image_url": "https://images.unsplash.com/photo-1618083707368-b3823daa2726?auto=format&fit=crop&w=400&q=80",
+        "nearby_facilities": "Locker rooms, Ticket counters, Souvenir shops"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [83.9560, 28.1888]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "tourist_6",
+        "name": "Mahendra Cave",
+        "category": "Tourist Places",
+        "description": "A large limestone cave famous for its natural stalactites and stalagmites, named after King Mahendra Bir Bikram Shah.",
+        "district": "Kaski",
+        "province": "Gandaki",
+        "image_url": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=400&q=80",
+        "nearby_facilities": "Visitor center, Gardens, Restrooms, Parking"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [83.9822, 28.2713]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "tourist_7",
+        "name": "World Peace Pagoda",
+        "category": "Tourist Places",
+        "description": "A massive white Buddhist stupa built by Nipponzan Myohoji on Anadu Hill, offering panoramic views of Pokhara and the Himalayas.",
+        "district": "Kaski",
+        "province": "Gandaki",
+        "image_url": "https://images.unsplash.com/photo-1542856391-010fb87dcfed?auto=format&fit=crop&w=400&q=80",
+        "nearby_facilities": "Cafes, Viewing platforms, Souvenir stalls, Toilets"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [83.9463, 28.2005]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "tourist_8",
+        "name": "Sarangkot",
+        "category": "Tourist Places",
+        "description": "The premier hilltop viewpoint for sunrise, sunset, and world-class paragliding adventures over the lake valley.",
+        "district": "Kaski",
+        "province": "Gandaki",
+        "image_url": "https://images.unsplash.com/photo-1582298538104-fe2e74c27f59?auto=format&fit=crop&w=400&q=80",
+        "nearby_facilities": "Paragliding launches, Tea shops, Guest houses, Cable car station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [83.9506, 28.2439]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "tourist_9",
+        "name": "Bindhyabasini Temple",
+        "category": "Tourist Places",
+        "description": "One of the oldest temples in Pokhara, dedicated to Goddess Bindhyabasini, a guardian deity of the valley.",
+        "district": "Kaski",
+        "province": "Gandaki",
+        "image_url": "https://images.unsplash.com/photo-1605649487212-47bdab064df7?auto=format&fit=crop&w=400&q=80",
+        "nearby_facilities": "Old Bazaar, Puja item vendors, Restrooms, Parking"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [83.9782, 28.2307]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "tourist_10",
+        "name": "Seti Gorge",
+        "category": "Tourist Places",
+        "description": "A deep and narrow river canyon where the turbulent, white Seti River runs carved through the city center.",
+        "district": "Kaski",
+        "province": "Gandaki",
+        "image_url": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=400&q=80",
+        "nearby_facilities": "Viewing bridge, Seti River Park, Cafeteria"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [83.9880, 28.2250]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "tourist_11",
+        "name": "International Mountain Museum",
+        "category": "Tourist Places",
+        "description": "A world-class museum documenting mountaineering history, geological exhibits, and the rich culture of Himalayan tribes.",
+        "district": "Kaski",
+        "province": "Gandaki",
+        "image_url": "https://images.unsplash.com/photo-1549880338-65ddcdfd017b?auto=format&fit=crop&w=400&q=80",
+        "nearby_facilities": "Research library, Gift shop, Cafe, Climbing wall, Parking"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [83.9818, 28.1893]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "tourist_12",
+        "name": "Tal Barahi Temple",
+        "category": "Tourist Places",
+        "description": "A unique double-roofed Hindu pagoda temple dedicated to Goddess Durga, situated on a small island in Phewa Lake.",
+        "district": "Kaski",
+        "province": "Gandaki",
+        "image_url": "https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=400&q=80",
+        "nearby_facilities": "Boat pier, Lifejacket stands, Surrounding cafes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [83.9498, 28.2091]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "tourist_13",
+        "name": "Pumdikot Shiva Statue",
+        "category": "Tourist Places",
+        "description": "A colossal 51-foot tall Shiva statue perched on Pumdikot Hill, featuring 108 shivalingas and sweeping mountain views.",
+        "district": "Kaski",
+        "province": "Gandaki",
+        "image_url": "https://images.unsplash.com/photo-1620121692029-d088224ddc74?auto=format&fit=crop&w=400&q=80",
+        "nearby_facilities": "Hilltop cafes, Parking, Viewpoints, Puja stalls"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [83.9262, 28.1770]
+      }
+    }
+  ]
+}

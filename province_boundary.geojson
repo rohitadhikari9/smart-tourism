@@ -1,0 +1,30 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Gandaki Province",
+        "capital": "Pokhara",
+        "country": "Nepal",
+        "description": "Province No. 4 of Nepal, renowned for its tourism, lakes, and the Annapurna range."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [83.40, 28.70],
+            [83.80, 28.85],
+            [84.40, 28.75],
+            [84.70, 28.40],
+            [84.55, 27.90],
+            [84.10, 27.75],
+            [83.50, 27.85],
+            [83.30, 28.20],
+            [83.40, 28.70]
+          ]
+        ]
+      }
+    }
+  ]
+}

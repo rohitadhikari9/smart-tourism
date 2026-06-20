@@ -1,0 +1,30 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Pokhara Metropolitan City",
+        "district": "Kaski",
+        "province": "Gandaki",
+        "type": "Metropolitan City",
+        "description": "Nepal's tourism capital, situated on the banks of Phewa Lake with stunning vistas of the Annapurna range."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [83.88, 28.26],
+            [84.05, 28.27],
+            [84.14, 28.20],
+            [84.12, 28.12],
+            [83.98, 28.14],
+            [83.91, 28.16],
+            [83.87, 28.22],
+            [83.88, 28.26]
+          ]
+        ]
+      }
+    }
+  ]
+}

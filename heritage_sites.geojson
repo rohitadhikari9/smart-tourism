@@ -1,0 +1,107 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "heritage_1",
+        "name": "Tal Barahi Temple",
+        "category": "Heritage Sites",
+        "description": "An iconic two-tiered Hindu pagoda-style temple dedicated to Goddess Durga, located on an island in Phewa Lake.",
+        "district": "Kaski",
+        "province": "Gandaki",
+        "image_url": "https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=400&q=80",
+        "nearby_facilities": "Boat services, Restrooms, Lakeside cafes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [83.9498, 28.2091]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "heritage_2",
+        "name": "Bindhyabasini Temple",
+        "category": "Heritage Sites",
+        "description": "Perched on a hilltop in the old bazaar, it is one of the oldest Hindu temples in Pokhara, dedicated to Goddess Bhagwati.",
+        "district": "Kaski",
+        "province": "Gandaki",
+        "image_url": "https://images.unsplash.com/photo-1605649487212-47bdab064df7?auto=format&fit=crop&w=400&q=80",
+        "nearby_facilities": "Flower stalls, Restrooms, Handicraft shops, Parking"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [83.9782, 28.2307]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "heritage_3",
+        "name": "World Peace Pagoda",
+        "category": "Heritage Sites",
+        "description": "A magnificent Buddhist peace monument built by Japanese monks to promote harmony and global peace, offering breathtaking vistas.",
+        "district": "Kaski",
+        "province": "Gandaki",
+        "image_url": "https://images.unsplash.com/photo-1542856391-010fb87dcfed?auto=format&fit=crop&w=400&q=80",
+        "nearby_facilities": "Scenic viewpoints, Cafes, Parking, Restrooms"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [83.9463, 28.2005]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "heritage_4",
+        "name": "Gupteshwor Mahadev Cave",
+        "category": "Heritage Sites",
+        "description": "A holy cave containing a natural stalagmite Shiva Lingam, with a dramatic passage leading behind the waterfall of Devi's Fall.",
+        "district": "Kaski",
+        "province": "Gandaki",
+        "image_url": "https://images.unsplash.com/photo-1618083707368-b3823daa2726?auto=format&fit=crop&w=400&q=80",
+        "nearby_facilities": "Ticket sales, Guide services, Restrooms, Parking"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [83.9560, 28.1888]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "heritage_5",
+        "name": "Matepani Gumba (Monastery)",
+        "category": "Heritage Sites",
+        "description": "A beautiful Tibetan Buddhist monastery situated on a hill in eastern Pokhara, adorned with magnificent paintings and a giant Buddha statue.",
+        "district": "Kaski",
+        "province": "Gandaki",
+        "image_url": "https://images.unsplash.com/photo-1542856391-010fb87dcfed?auto=format&fit=crop&w=400&q=80",
+        "nearby_facilities": "Gardens, Meditation hall, Restrooms, Parking"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [84.0090, 28.2255]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "heritage_6",
+        "name": "Jangchub Choeling Monastery",
+        "category": "Heritage Sites",
+        "description": "Located in the Tashi Palkhel Tibetan settlement in Hemja, this monastery is a key center for Buddhist philosophy and spiritual life.",
+        "district": "Kaski",
+        "province": "Gandaki",
+        "image_url": "https://images.unsplash.com/photo-1605649487212-47bdab064df7?auto=format&fit=crop&w=400&q=80",
+        "nearby_facilities": "Tibetan handicraft market, Cafe, Parking, Restrooms"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [83.9580, 28.2325]
+      }
+    }
+  ]
+}

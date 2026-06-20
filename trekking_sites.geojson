@@ -1,0 +1,106 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "trek_1",
+        "name": "Sarangkot-Naudanda Trek",
+        "category": "Trekking Sites",
+        "description": "An easy, scenic ridge trail starting from Sarangkot viewpoint and winding through Kaskikot village to Naudanda. Offers breathtaking views of the Annapurnas and Phewa Lake.",
+        "district": "Kaski",
+        "province": "Gandaki",
+        "image_url": "https://images.unsplash.com/photo-1549880338-65ddcdfd017b?auto=format&fit=crop&w=400&q=80",
+        "difficulty": "Easy to Moderate",
+        "distance_km": 9.5,
+        "duration": "3-4 hours"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [83.9506, 28.2439],
+          [83.9410, 28.2460],
+          [83.9280, 28.2485],
+          [83.9150, 28.2520],
+          [83.9010, 28.2540],
+          [83.8820, 28.2580]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "trek_2",
+        "name": "Kahun Danda Trail",
+        "category": "Trekking Sites",
+        "description": "A short, rewarding climb to the top of Kahun Danda (1,444m), featuring a historic watchtower and stunning panoramic vistas of the Pokhara Valley and mountains.",
+        "district": "Kaski",
+        "province": "Gandaki",
+        "image_url": "https://images.unsplash.com/photo-1455587734955-081b22074882?auto=format&fit=crop&w=400&q=80",
+        "difficulty": "Moderate",
+        "distance_km": 5.2,
+        "duration": "2-3 hours"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [83.9980, 28.2320],
+          [84.0040, 28.2350],
+          [84.0110, 28.2380],
+          [84.0160, 28.2410],
+          [84.0200, 28.2430]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "trek_3",
+        "name": "Peace Pagoda Forest Loop",
+        "category": "Trekking Sites",
+        "description": "A beautiful forested hiking trail that climbs from Damside up Anadu Hill to the World Peace Pagoda, then descends through lush woodland to the Phewa lake shore.",
+        "district": "Kaski",
+        "province": "Gandaki",
+        "image_url": "https://images.unsplash.com/photo-1542856391-010fb87dcfed?auto=format&fit=crop&w=400&q=80",
+        "difficulty": "Easy to Moderate",
+        "distance_km": 4.8,
+        "duration": "2 hours"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [83.9600, 28.2000],
+          [83.9550, 28.1990],
+          [83.9490, 28.1995],
+          [83.9463, 28.2005],
+          [83.9445, 28.2030],
+          [83.9440, 28.2050]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "trek_4",
+        "name": "Begnas Rupa Ridge Trail",
+        "category": "Trekking Sites",
+        "description": "A delightful ridge-top hiking trail that runs between Begnas Lake and Rupa Lake. Passing through Sundaridanda and Pachabhaiya, this is a segment of the legendary Royal Trek.",
+        "district": "Kaski",
+        "province": "Gandaki",
+        "image_url": "https://images.unsplash.com/photo-1605649487212-47bdab064df7?auto=format&fit=crop&w=400&q=80",
+        "difficulty": "Easy",
+        "distance_km": 6.0,
+        "duration": "2 hours"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [84.0880, 28.1760],
+          [84.0950, 28.1710],
+          [84.1030, 28.1630],
+          [84.1120, 28.1570]
+        ]
+      }
+    }
+  ]
+}
